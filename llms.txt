@@ -15,6 +15,7 @@ with a lasting commitment to research reproducibility and open science.
 ## Collaborate and contact
 
 - [Collaborate](https://anjos.ai/collaborate/index.md): Working with the Idiap Medical AI Group: clinical research partnerships, joint grants, student projects and industry collaborations in medical AI.
+- [Idiap careers portal](https://www.idiap.ch/en/careers): the only place open, funded positions (PhD, postdoc, engineer, internship) are advertised and applied for. Individual requests for positions sent any other way go unanswered.
 - [Contact](https://anjos.ai/contact/index.md): How to reach me (in order of preference).
 
 ## Research projects
