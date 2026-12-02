@@ -1,0 +1,48 @@
+# André Anjos
+
+> André Anjos leads the Medical AI Group at the Idiap Research Institute, working on machine learning, computer vision, and signal processing for medical decision making, research reproducibility, and open science.
+
+I lead the [Medical AI Group](https://www.idiap.ch/en/research/groups/medical-artificial-intelligence)
+at the [Idiap Research Institute](https://www.idiap.ch) in Martigny, Switzerland,
+where I work on machine learning and computer vision for medical decision making,
+with a lasting commitment to research reproducibility and open science.
+
+- Role: Head of the Medical AI Group, Idiap Research Institute
+- Location: Martigny, Switzerland
+- Email: andre.anjos@idiap.ch
+- ORCID: https://orcid.org/0000-0001-7248-4014
+
+## Collaborate and contact
+
+- [Collaborate](https://anjos.ai/collaborate/index.md): Working with the Idiap Medical AI Group: clinical research partnerships, joint grants, student projects and industry collaborations in medical AI.
+- [Contact](https://anjos.ai/contact/index.md): How to reach me (in order of preference).
+
+## Research projects
+
+- [Ophthalmology — Uveitis](https://anjos.ai/projects/uveitis/index.md): AI-assisted grading of intraocular inflammation in uveitis from retinal fluorescein angiography, developed with the Jules-Gonin Eye Hospital.
+- [Neurophysiology — Sleep Medicine](https://anjos.ai/projects/sleep-medicine/index.md): Generalisable, reproducible automatic sleep-stage classification from polysomnography, working toward foundation models for sleep medicine.
+- [Trustworthy and Fair Medical AI](https://anjos.ai/projects/trustworthy-fair-ai/index.md): Making medical AI fair across patient subgroups and useful in the clinic, with evaluation frameworks, foundation-model bias analysis, and utility-fairness trade-offs.
+- [Ophthalmology — Retinal Image Analysis](https://anjos.ai/projects/retinal-image-analysis/index.md): Segmentation and analysis of retinal fundus images (vessels, optic disc, blood flow) with minimalistic, reproducible, and clinically deployable models.
+- [Radiology — Robust Image Analysis](https://anjos.ai/projects/tuberculosis-radiology/index.md): Interpretable, generalisable computer-aided analysis of radiological images — detecting tuberculosis on chest X-rays and extracting stable quantitative biomarkers from CT — built to hold up across scanners and populations.
+- [Epidemiology — Anticipating Risk](https://anjos.ai/projects/tuberculosis-epidemiology/index.md): Machine learning on routine clinical records, chest radiographs, and patient-contact networks to flag who is most at risk — from diabetic-foot complications to drug-resistant infection to tuberculosis.
+- [Angiology — Fibromuscular Dysplasia](https://anjos.ai/projects/fibromuscular-dysplasia/index.md): Machine learning for the characterisation and diagnosis of fibromuscular dysplasia, in collaboration with CHUV's angiology department.
+- [Reproducible Research and Open Science](https://anjos.ai/projects/reproducibility/index.md): Software suites and open platforms that make computational research repeatable, shareable, extensible, and stable, including the BEAT open-science platform.
+- [Remote Photoplethysmography and Vital Signs](https://anjos.ai/projects/rppg-vital-signs/index.md): Reproducible, camera-based estimation of vital signs, putting remote photoplethysmography on a shared, openly benchmarked footing.
+- [Biometrics and Presentation-Attack Detection](https://anjos.ai/projects/biometrics-pad/index.md): Earlier work with the Idiap Biometrics group on robust recognition and presentation-attack detection that generalises to unseen attacks.
+- [High-Energy Physics — ATLAS Trigger (CERN)](https://anjos.ai/projects/hep-cern/index.md): Earlier work at CERN's ATLAS experiment on real-time trigger and data-acquisition systems, and neural-network methods for particle recognition.
+
+## Research outputs
+
+- [Research outputs, as JSON](https://anjos.ai/outputs/index.json): every paper, preprint, chapter, patent, thesis, dataset and software package (146 entries), with DOIs, PDF links and companion code. Generated from Zotero.
+- [Research outputs](https://anjos.ai/outputs/): the same, as a filterable web page
+- [Curriculum vitae (PDF)](https://anjos.ai/andre-anjos-cv.pdf)
+- [Google Scholar](https://scholar.google.ch/citations?user=pAfLhMoAAAAJ)
+
+## Optional
+
+- [Short biography](https://anjos.ai/about/index.md): Biography of André Anjos, head of the Medical AI Group at the Idiap Research Institute: from neural networks at CERN to biometrics and medical AI. Long, short and one-line versions.
+- [Experience](https://anjos.ai/experience/): Professional experience and education of André Anjos: Idiap Research Institute, CERN's ATLAS experiment, and a Ph.D. in signal processing and machine learning.
+- [Funding](https://anjos.ai/funding/): Research grants led by André Anjos in medical AI — Swiss National Science Foundation, Innosuisse and foundation funding — and earlier grants he contributed to.
+- [Supervised Theses](https://anjos.ai/theses/): Master and doctoral theses in medical AI, computer vision and biometrics supervised by André Anjos at Idiap, each linked to its research project.
+- [Teaching](https://anjos.ai/teaching/): Graduate machine-learning courses and summer schools taught by André Anjos at EPFL, the University of Zürich and the Idiap–UniDistance Master in AI, with a focus on reproducible research.
+- [Media](https://anjos.ai/media/): Talks, interviews and press coverage on medical AI and reproducible research featuring André Anjos.
