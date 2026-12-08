@@ -41,9 +41,9 @@ with a lasting commitment to research reproducibility and open science.
 
 ## Optional
 
-- [Short biography](https://anjos.ai/about/index.md): Biography of André Anjos, head of the Medical AI Group at the Idiap Research Institute: from neural networks at CERN to biometrics and medical AI. Long, short and one-line versions.
+- [Short biography](https://anjos.ai/about/index.md): Biography of André Anjos, head of Idiap's Medical AI Group: from neural networks at CERN to biometrics and medical AI.
 - [Experience](https://anjos.ai/experience/): Professional experience and education of André Anjos: Idiap Research Institute, CERN's ATLAS experiment, and a Ph.D. in signal processing and machine learning.
 - [Funding](https://anjos.ai/funding/): Research grants led by André Anjos in medical AI — Swiss National Science Foundation, Innosuisse and foundation funding — and earlier grants he contributed to.
 - [Supervised Theses](https://anjos.ai/theses/): Master and doctoral theses in medical AI, computer vision and biometrics supervised by André Anjos at Idiap, each linked to its research project.
-- [Teaching](https://anjos.ai/teaching/): Graduate machine-learning courses and summer schools taught by André Anjos at EPFL, the University of Zürich and the Idiap–UniDistance Master in AI, with a focus on reproducible research.
+- [Teaching](https://anjos.ai/teaching/): Graduate machine-learning courses and summer schools by André Anjos at EPFL, the University of Zurich and the Idiap-UniDistance Master in AI.
 - [Media](https://anjos.ai/media/): Talks, interviews and press coverage on medical AI and reproducible research featuring André Anjos.
